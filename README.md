@@ -1,5 +1,7 @@
 # CineViz - Video Analysis based on Cinemetrics / 基于计量电影学的视频风格数据可视化工具
 
+> 此测试分支已打包浏览器ONNX切点检测模型及加载代码。保留现有界面，自动识别使用ONNX；模型来源、支持格式和本地测试方式见 [ONNX测试说明](docs/ONNX-TEST.md)。下方在线体验链接仍对应main分支，不代表本测试分支已经部署。
+
 <div align="center">
   <img src="public/logo.svg" alt="Logo" width="120" height="120">
   <h3 align="center">CineViz</h3>

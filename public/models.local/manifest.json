@@ -1,0 +1,19 @@
+{
+  "schema": "cineviz.local-model-manifest.v1",
+  "id": "bytenn-compat-research-20261106",
+  "status": "experimental",
+  "source": "Locally converted installed Jianying 11.7.0 assets; not self-trained; redistribution not established",
+  "channelOrder": "BGR",
+  "normalization": "x/127.5-1",
+  "inputSize": 96,
+  "window": 7,
+  "threshold": 0.35,
+  "backbone": {
+    "url": "backbone.onnx",
+    "sha256": "9e073a8c6011586b3eb97534f094f0a593bc32b268a6f5ef414f76be10e02fc5"
+  },
+  "temporal": {
+    "url": "temporal.onnx",
+    "sha256": "e542b93b166a9ba6cfe9405affd63c4b87f74f8d78d2f1b377ba9ed50682c1a3"
+  }
+}

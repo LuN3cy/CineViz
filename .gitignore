@@ -25,3 +25,12 @@ dist-ssr
 
 # Tauri
 src-tauri/
+
+# Model test bundle: track only the verified ONNX assets.
+!/public/models.local/
+/public/models.local/*
+!/public/models.local/manifest.json
+!/public/models.local/backbone.onnx
+!/public/models.local/temporal.onnx
+/public/validation.local/
+/data/operations-private/

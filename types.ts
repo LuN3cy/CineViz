@@ -28,6 +28,10 @@ export interface PaletteItem {
 }
 
 export interface AnalysisData {
+  analysisMethod?: string;
+  analysisStatus?: 'experimental' | 'verified' | 'external';
+  analysisNote?: string;
+  detection?: {modelId:string;frameCount:number;engine:string;totalWallMs:number;initMs:number;inferenceMs:number;sourceFrameIndices:number[];sourcePts:number[];ptsLayout?:'per-frame'|'per-cut'};
   fileName: string;
   shots: Shot[];
   frames: FrameData[];

@@ -35,6 +35,9 @@ jobs:
         env:
           GITHUB_PAGES: true
 
+      - name: Verify ONNX deployment assets
+        run: npm run check:web-release
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "tauri": "tauri"
+    "tauri": "tauri",
+    "typecheck": "tsc --noEmit",
+    "check:web-release": "node tools/check-web-release.mjs dist --prune-research"
   },
   "dependencies": {
     "@tauri-apps/api": "^2.9.1",
@@ -18,7 +20,8 @@
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "recharts": "^3.5.0",
-    "tailwind-merge": "^3.4.0"
+    "tailwind-merge": "^3.4.0",
+    "mp4box": "^2.3.0"
   },
   "devDependencies": {
     "@tauri-apps/cli": "^2.9.6",

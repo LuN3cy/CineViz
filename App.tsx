@@ -107,7 +107,7 @@ const TRANS = {
     xiaohongshu: "Xiaohongshu",
     bilibili: "Bilibili",
     modeShort: "Short Video / Auto-Detect",
-    modeShortDesc: "Best for videos < 30 min. Uses visual algorithm to detect cuts automatically.",
+    modeShortDesc: "ONNX shot detection for MP4, MOV and M4V with browser-supported video codecs.",
     modeMovie: "Movie / EDL Import",
     modeMovieDesc: "Best for feature films. Upload video + .edl file for 100% accurate cut detection.",
     dropVideo: "Drop Video Here",
@@ -132,7 +132,7 @@ const TRANS = {
     xiaohongshu: "小红书",
     bilibili: "Bilibili",
     modeShort: "短片 / 自动识别",
-    modeShortDesc: "适合30分钟以内的短片。使用视觉算法自动识别镜头切分点。",
+    modeShortDesc: "使用ONNX检测MP4、MOV、M4V中的镜头切点；视频编码需受当前浏览器支持。",
     modeMovie: "电影 / EDL 导入",
     modeMovieDesc: "适合长篇电影。需上传视频和.edl剪辑表，操作耗时更短、准确率更高。",
     dropVideo: "拖入视频文件",
@@ -205,6 +205,10 @@ const App: React.FC = () => {
   // --- Handlers ---
 
   const startProcessing = async (file: File, edl: File | null) => {
+      if (!edl && !/\.(mp4|mov|m4v)$/i.test(file.name)) {
+        alert(lang === 'zh' ? 'ONNX自动检测支持MP4、MOV、M4V容器，视频编码需受当前浏览器支持。其他容器请转换后重试，或使用EDL导入。' : 'ONNX automatic detection supports MP4, MOV and M4V with browser-supported video codecs. Convert other containers or import an EDL.');
+        return;
+      }
       // Abort previous upload if any
       if (abortControllerRef.current) {
         abortControllerRef.current.abort();
@@ -250,7 +254,7 @@ const App: React.FC = () => {
             console.log("Upload cancelled");
         } else {
             console.error(err);
-            alert("Error processing video.");
+            alert(err instanceof Error ? err.message : 'Error processing video.');
         }
       } finally {
         // Only reset loading if this is still the active controller
