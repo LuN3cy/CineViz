@@ -1,5 +1,7 @@
 # CineViz - Video Analysis based on Cinemetrics / 基于计量电影学的视频风格数据可视化工具
 
+**项目迁移** · CineViz 1.0 已迁移至 [cineviz.top](https://cineviz.top/)。本仓库保留早期版本，使用新版拉片工作台请访问新站。
+
 <div align="center">
   <img src="public/logo.svg" alt="Logo" width="120" height="120">
   <h3 align="center">CineViz</h3>
@@ -9,7 +11,7 @@
     基于计量电影学的视频节奏与视觉分析工具。
     <br />
     <br />
-    <a href="https://LuN3cy.github.io/CineViz/"><strong>View Demo / 在线体验 »</strong></a>
+    <a href="https://cineviz.top/"><strong>View Demo / 在线体验 »</strong></a>
   </p>
 </div>
 
