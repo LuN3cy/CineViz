@@ -41,7 +41,9 @@
 ## 🚀 Getting Started / 快速开始
 
 ### Online / 在线使用
-Visit [https://LuN3cy.github.io/CineViz/](https://LuN3cy.github.io/CineViz/)
+新版拉片工作台 / Current CineViz workspace: [cineviz.top](https://cineviz.top/)
+
+早期演示归档 / Archived demo: [GitHub Pages](https://LuN3cy.github.io/CineViz/)
 
 ### Local Development / 本地开发
 
